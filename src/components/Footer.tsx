@@ -51,9 +51,11 @@ const Footer = () => {
           {/* Company Info */}
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 bg-gradient-hero rounded-lg flex items-center justify-center">
-                <Zap className="h-5 w-5 text-white" />
-              </div>
+              <img 
+                src="/lovable-uploads/6fbf48c1-7ed8-4c0c-a9b2-ab1bc02a40d3.png" 
+                alt="DS Energize Logo" 
+                className="w-8 h-8"
+              />
               <span className="font-heading font-bold text-xl">DS Energize</span>
             </div>
             <p className="text-muted-foreground mb-4 text-sm leading-relaxed">
