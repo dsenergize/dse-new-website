@@ -162,6 +162,11 @@ const Navigation = () => {
               </NavigationMenuList>
             </NavigationMenu>
 
+            <Button asChild variant="secondary" className="shadow-yellow mr-3">
+              <a href="https://os.dsenergize.com" target="_blank" rel="noopener noreferrer">
+                Our OS
+              </a>
+            </Button>
             <Button asChild variant="default" className="shadow-orange">
               <Link to="/pricing">Pricing & Plans</Link>
             </Button>
@@ -263,7 +268,12 @@ const Navigation = () => {
             >
               Contact
             </Link>
-            <div className="px-3 pt-2">
+            <div className="px-3 pt-2 space-y-2">
+              <Button asChild variant="secondary" className="w-full">
+                <a href="https://os.dsenergize.com" target="_blank" rel="noopener noreferrer">
+                  Our OS
+                </a>
+              </Button>
               <Button asChild variant="default" className="w-full">
                 <Link to="/pricing" onClick={() => setIsOpen(false)}>
                   Pricing & Plans
