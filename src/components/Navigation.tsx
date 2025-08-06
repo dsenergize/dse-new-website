@@ -41,11 +41,9 @@ const Navigation = () => {
           {/* Logo */}
           <div className="flex items-center">
             <Link to="/" className="flex items-center space-x-2 group">
-              <img 
-                src="/lovable-uploads/6fbf48c1-7ed8-4c0c-a9b2-ab1bc02a40d3.png" 
-                alt="DS Energize Logo" 
-                className="w-8 h-8 group-hover:scale-110 transition-smooth"
-              />
+              <div className="w-8 h-8 bg-gradient-hero rounded-lg flex items-center justify-center group-hover:scale-110 transition-smooth">
+                <Zap className="h-5 w-5 text-white" />
+              </div>
               <span className="font-heading font-bold text-xl text-foreground">
                 DS Energize
               </span>

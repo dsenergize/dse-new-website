@@ -15,13 +15,6 @@ const HeroSection = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
           <div className="space-y-8 animate-fade-in">
-            <div className="flex justify-center lg:justify-start mb-6">
-              <img 
-                src="/lovable-uploads/f5894228-21ba-43ee-a293-d9990becd069.png" 
-                alt="DS Energize Logo" 
-                className="w-24 h-24 object-contain"
-              />
-            </div>
             <div className="space-y-4">
               <Badge variant="secondary" className="px-3 py-1 text-sm font-medium">
                 <Zap className="w-3 h-3 mr-1" />
